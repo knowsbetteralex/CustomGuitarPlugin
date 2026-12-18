@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "name": "Starter Crunch",
+  "nodes": [
+    {"type":"highpass", "params":{"hz":85,"q":0.707}},
+    {"type":"peak", "params":{"hz":850,"q":0.8,"db":3}},
+    {"type":"drive", "params":{"drive_db":19,"bias":0.08,"mix":1,"trim_db":-9}},
+    {"type":"lowpass", "params":{"hz":6300,"q":0.707}},
+    {"type":"peak", "params":{"hz":2400,"q":1,"db":-2}},
+    {"type":"gain", "params":{"db":-3}}
+  ],
+  "metadata":{"description":"Synthetic example, not a match to a real reference."}
+}

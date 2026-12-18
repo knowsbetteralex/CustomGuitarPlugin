@@ -1,0 +1,10 @@
+/build/
+/.venv/
+__pycache__/
+*.pyc
+*.wav
+*.dll
+*.dylib
+*.so
+*.vst3
+*.gtpreset.tmp
